@@ -1,0 +1,60 @@
+Python Developer Job Description
+
+Position: Senior Python Developer
+Location: Remote/On-site
+Experience: 3-5 years
+
+Job Summary:
+We are looking for a skilled Python Developer to join our development team. The ideal candidate will be responsible for developing and maintaining high-quality Python applications, working with various frameworks, and contributing to our backend systems.
+
+Required Skills:
+- Python 3.7+
+- FastAPI/Django/Flask
+- REST API development
+- SQL/PostgreSQL/MySQL
+- Git version control
+- Docker/Containerization
+- Linux/Unix systems
+- Agile/Scrum methodologies
+- Unit testing (pytest/unittest)
+- CI/CD pipelines
+
+Preferred Skills:
+- Machine Learning (scikit-learn, pandas, numpy)
+- AWS/Cloud platforms
+- Microservices architecture
+- Redis/Caching
+- Message queues (RabbitMQ, Kafka)
+- GraphQL
+- DevOps practices
+- Kubernetes
+- Monitoring tools (Prometheus, Grafana)
+
+Responsibilities:
+- Develop and maintain Python applications
+- Design and implement RESTful APIs
+- Write clean, maintainable, and efficient code
+- Collaborate with cross-functional teams
+- Participate in code reviews
+- Debug and troubleshoot applications
+- Optimize application performance
+- Implement security best practices
+
+Requirements:
+- Bachelor's degree in Computer Science or related field
+- 3-5 years of professional Python development experience
+- Strong understanding of software development principles
+- Experience with database design and optimization
+- Knowledge of web development frameworks
+- Problem-solving and analytical skills
+- Good communication and teamwork abilities
+
+Benefits:
+- Competitive salary
+- Health insurance
+- Flexible working hours
+- Professional development opportunities
+- Modern tech stack
+- Collaborative work environment
+
+This position offers an excellent opportunity to work with cutting-edge technologies and contribute to innovative projects in a dynamic team environment.
